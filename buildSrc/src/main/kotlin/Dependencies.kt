@@ -46,7 +46,7 @@ object Versions {
     const val rules = "1.5.0"
     const val archComponentTest = "2.1.0"
     const val kakao = "2.4.0"
-    const val mockK = "1.10.0"
+    const val mockK = "1.13.5"
     const val liveDataTesting = "1.1.2"
     const val kotlinxCoroutines = "1.6.4"
 }
@@ -123,7 +123,7 @@ object BuildModules {
 }
 
 object AndroidSdk {
-    const val minSdkVersion = 16
+    const val minSdkVersion = 21
     const val compileSdkVersion = 33
     const val targetSdkVersion = compileSdkVersion
     const val versionCode = 1

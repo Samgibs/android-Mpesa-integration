@@ -69,9 +69,7 @@ android {
     namespace = "com.androidstudy.mpesa"
 }
 
-kapt {
-    generateStubs = true
-}
+// kapt configuration removed as generateStubs is deprecated
 
 dependencies {
     implementation(fileTree(mapOf("dir" to "libs", "include" to listOf("*.jar"))))
